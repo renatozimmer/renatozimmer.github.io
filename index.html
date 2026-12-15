@@ -69,6 +69,16 @@
   .feature ul { list-style: none; display: grid; gap: 10px; }
   .feature li { padding-left: 22px; position: relative; color: var(--muted); font-size: .95rem; }
   .feature li::before { content: ""; position: absolute; left: 0; top: .62em; width: 8px; height: 8px; border-radius: 2px; background: var(--accent); }
+  .products { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; }
+  .product { display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; text-decoration: none; transition: transform .15s, border-color .15s; }
+  .product:hover { transform: translateY(-2px); border-color: var(--accent); }
+  .product .label { color: var(--accent-2); font-size: .8rem; font-weight: 600; text-transform: uppercase; letter-spacing: .08em; }
+  .product h3 { font-size: 1.4rem; margin: 6px 0 10px; }
+  .product p { color: var(--muted); font-size: .95rem; margin-bottom: 16px; }
+  .product ul { list-style: none; display: grid; gap: 8px; margin-bottom: 20px; }
+  .product li { padding-left: 22px; position: relative; color: var(--muted); font-size: .92rem; }
+  .product li::before { content: ""; position: absolute; left: 0; top: .62em; width: 8px; height: 8px; border-radius: 2px; background: var(--accent); }
+  .product .visit { margin-top: auto; color: var(--accent); font-weight: 600; font-size: .95rem; }
   .note { margin-top: 18px; color: var(--muted); font-size: .92rem; }
 
   .contact { text-align: center; }
@@ -82,6 +92,7 @@
     <a class="brand" href="#">renato<span style="color:var(--accent)">.</span>zimmer</a>
     <ul>
       <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#produtos">Produtos</a></li>
       <li><a href="#stack">Stack</a></li>
       <li><a href="#trabalho">Trabalho</a></li>
       <li><a href="#contato">Contato</a></li>
@@ -133,6 +144,39 @@
       <div><h3>Front-end</h3><div class="tags"><span class="tag">React</span><span class="tag">Angular</span><span class="tag">Streamlit</span><span class="tag">HTML & CSS</span></div></div>
       <div><h3>IA</h3><div class="tags"><span class="tag">Ollama</span><span class="tag">ChromaDB</span><span class="tag">RAG</span><span class="tag">Claude</span><span class="tag">Agentes</span></div></div>
       <div><h3>Infra</h3><div class="tags"><span class="tag">Docker</span><span class="tag">GitHub Actions</span><span class="tag">Cloudflare</span><span class="tag">Linux / VPS</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="produtos">
+  <div class="wrap">
+    <h2>Produtos digitais</h2>
+    <p class="sub">Plataformas SaaS para o varejo alimentar, em produção em redes supermercadistas.</p>
+    <div class="products">
+      <a class="product" href="https://retailrise.com.br" target="_blank" rel="noopener">
+        <div class="label">WMS · Logística</div>
+        <h3>Retail Rise</h3>
+        <p>WMS para supermercados e centros de distribuição: recebimento, armazenagem, picking, crossdocking, ressuprimento, inventário e expedição em uma única plataforma, com app para coletores de dados.</p>
+        <ul>
+          <li>Integração com ERP TOTVS Consinco</li>
+          <li>Controle FEFO de lotes e validade</li>
+          <li>Dashboards operacionais em tempo real</li>
+          <li>Arquitetura multiempresa com segregação de dados</li>
+        </ul>
+        <span class="visit">retailrise.com.br ↗</span>
+      </a>
+      <a class="product" href="https://maisselos.com.br" target="_blank" rel="noopener">
+        <div class="label">Fidelização · Campanhas</div>
+        <h3>Mais Selos</h3>
+        <p>Plataforma de selos digitais para supermercados: o cliente se identifica pelo CPF, acumula selos a cada compra e resgata produtos por voucher no app — sem cartela de papel.</p>
+        <ul>
+          <li>Gestão de campanhas e regras promocionais</li>
+          <li>App do cliente com cartela digital e vouchers</li>
+          <li>Integração via API com ERPs, PDVs e e-commerce</li>
+          <li>CRM e relatórios em tempo real</li>
+        </ul>
+        <span class="visit">maisselos.com.br ↗</span>
+      </a>
     </div>
   </div>
 </section>
