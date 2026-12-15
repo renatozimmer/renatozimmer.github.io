@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Renato Cardoso Zimmer · Desenvolvedor Full Stack</title>
+<meta name="description" content="Renato Cardoso Zimmer — desenvolvedor full stack em Florianópolis. SaaS, APIs, front-end e IA aplicada.">
+<meta property="og:title" content="Renato Cardoso Zimmer · Desenvolvedor Full Stack">
+<meta property="og:description" content="SaaS, APIs, front-end e IA aplicada. Florianópolis, SC.">
+<meta property="og:image" content="https://avatars.githubusercontent.com/u/19803918?v=4">
+<link rel="icon" href="https://avatars.githubusercontent.com/u/19803918?s=64&v=4">
+<style>
+  :root {
+    --bg: #0b0f17; --surface: #121826; --line: #1f2937; --text: #e5e7eb;
+    --muted: #94a3b8; --accent: #38bdf8; --accent-2: #a78bfa;
+    --radius: 14px; --max: 1040px;
+  }
+  @media (prefers-color-scheme: light) {
+    :root { --bg: #f8fafc; --surface: #ffffff; --line: #e2e8f0; --text: #0f172a; --muted: #475569; --accent: #0284c7; --accent-2: #7c3aed; }
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font: 16px/1.65 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); }
+  a { color: inherit; }
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+
+  nav { position: sticky; top: 0; z-index: 10; backdrop-filter: blur(10px); background: color-mix(in srgb, var(--bg) 80%, transparent); border-bottom: 1px solid var(--line); }
+  nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; }
+  nav .brand { font-weight: 700; text-decoration: none; letter-spacing: -.01em; }
+  nav ul { display: flex; gap: 22px; list-style: none; }
+  nav ul a { color: var(--muted); text-decoration: none; font-size: .95rem; }
+  nav ul a:hover { color: var(--text); }
+  @media (max-width: 640px) { nav ul { display: none; } }
+
+  header.hero { padding: 96px 0 72px; }
+  .hero-grid { display: grid; grid-template-columns: 1fr auto; gap: 48px; align-items: center; }
+  .eyebrow { color: var(--accent); font-weight: 600; font-size: .9rem; letter-spacing: .08em; text-transform: uppercase; }
+  h1 { font-size: clamp(2.2rem, 5vw, 3.6rem); line-height: 1.1; letter-spacing: -.03em; margin: 12px 0 20px; }
+  h1 span { background: linear-gradient(90deg, var(--accent), var(--accent-2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .lead { color: var(--muted); font-size: 1.15rem; max-width: 600px; }
+  .avatar { width: 200px; height: 200px; border-radius: 50%; border: 3px solid var(--line); box-shadow: 0 0 0 8px color-mix(in srgb, var(--accent) 12%, transparent); }
+  @media (max-width: 760px) { .hero-grid { grid-template-columns: 1fr; } .avatar { width: 120px; height: 120px; order: -1; } header.hero { padding-top: 56px; } }
+  .cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+  .btn { display: inline-flex; align-items: center; gap: 8px; padding: 11px 18px; border-radius: 10px; text-decoration: none; font-weight: 600; font-size: .95rem; border: 1px solid var(--line); transition: transform .15s, border-color .15s; }
+  .btn:hover { transform: translateY(-1px); border-color: var(--accent); }
+  .btn.primary { background: var(--accent); color: #04111d; border-color: transparent; }
+  .btn svg { width: 18px; height: 18px; fill: currentColor; }
+
+  section { padding: 72px 0; border-top: 1px solid var(--line); }
+  h2 { font-size: 1.75rem; letter-spacing: -.02em; margin-bottom: 8px; }
+  .sub { color: var(--muted); margin-bottom: 36px; max-width: 640px; }
+
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 18px; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; }
+  .card .icon { width: 40px; height: 40px; border-radius: 10px; display: grid; place-items: center; background: color-mix(in srgb, var(--accent) 14%, transparent); color: var(--accent); margin-bottom: 14px; font-size: 1.2rem; }
+  .card h3 { font-size: 1.08rem; margin-bottom: 6px; }
+  .card p { color: var(--muted); font-size: .95rem; }
+
+  .stack { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; }
+  .stack h3 { font-size: .85rem; color: var(--muted); text-transform: uppercase; letter-spacing: .08em; margin-bottom: 10px; }
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+  .tag { padding: 5px 11px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); font-size: .88rem; }
+
+  .feature { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 32px; display: grid; grid-template-columns: 1.3fr 1fr; gap: 32px; }
+  @media (max-width: 760px) { .feature { grid-template-columns: 1fr; } }
+  .feature .label { color: var(--accent-2); font-size: .8rem; font-weight: 600; text-transform: uppercase; letter-spacing: .08em; }
+  .feature h3 { font-size: 1.35rem; margin: 6px 0 12px; }
+  .feature p { color: var(--muted); }
+  .feature ul { list-style: none; display: grid; gap: 10px; }
+  .feature li { padding-left: 22px; position: relative; color: var(--muted); font-size: .95rem; }
+  .feature li::before { content: ""; position: absolute; left: 0; top: .62em; width: 8px; height: 8px; border-radius: 2px; background: var(--accent); }
+  .note { margin-top: 18px; color: var(--muted); font-size: .92rem; }
+
+  .contact { text-align: center; }
+  .contact .cta { justify-content: center; }
+  footer { padding: 32px 0 48px; color: var(--muted); font-size: .88rem; text-align: center; border-top: 1px solid var(--line); }
+</style>
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#">renato<span style="color:var(--accent)">.</span>zimmer</a>
+    <ul>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#stack">Stack</a></li>
+      <li><a href="#trabalho">Trabalho</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">Desenvolvedor Full Stack · Florianópolis, SC</div>
+      <h1>Renato Cardoso Zimmer.<br><span>SaaS, APIs e IA aplicada.</span></h1>
+      <p class="lead">Construo produtos web de ponta a ponta — da modelagem de dados ao deploy — e levo IA generativa para dentro de sistemas reais, com segurança e previsibilidade.</p>
+      <div class="cta">
+        <a class="btn primary" href="https://www.linkedin.com/in/renato-zimmer/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+          LinkedIn
+        </a>
+        <a class="btn" href="https://github.com/renatozimmer" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24"><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.82-.26.82-.57v-2c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.07 1.83 2.8 1.3 3.49 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.42.36.81 1.1.81 2.22v3.29c0 .32.21.69.82.57A12 12 0 0 0 12 .3"/></svg>
+          GitHub
+        </a>
+      </div>
+    </div>
+    <img class="avatar" src="https://avatars.githubusercontent.com/u/19803918?v=4" alt="Foto de Renato Cardoso Zimmer">
+  </div>
+</header>
+
+<section id="sobre">
+  <div class="wrap">
+    <h2>O que eu faço</h2>
+    <p class="sub">Atualmente na <strong>SoftPeople</strong>, atuo em todas as camadas do produto — e no que conecta tudo isso a quem usa.</p>
+    <div class="cards">
+      <div class="card"><div class="icon">⚙</div><h3>Back-end & APIs</h3><p>APIs REST com NestJS e FastAPI, autenticação, permissões, multi-tenancy e modelagem em PostgreSQL.</p></div>
+      <div class="card"><div class="icon">◧</div><h3>Front-end</h3><p>Interfaces em React e Angular com TypeScript, do protótipo de design ao componente de produção.</p></div>
+      <div class="card"><div class="icon">✦</div><h3>IA aplicada</h3><p>RAG com bancos vetoriais, LLMs rodando localmente, guardrails determinísticos e agentes de automação.</p></div>
+      <div class="card"><div class="icon">⇪</div><h3>Entrega & operação</h3><p>Docker, pipelines de CI/CD, deploy em VPS e Cloudflare, testes automatizados e observabilidade.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="stack">
+  <div class="wrap">
+    <h2>Stack</h2>
+    <p class="sub">Ferramentas que uso no dia a dia.</p>
+    <div class="stack">
+      <div><h3>Linguagens</h3><div class="tags"><span class="tag">TypeScript</span><span class="tag">JavaScript</span><span class="tag">Python</span><span class="tag">SQL</span></div></div>
+      <div><h3>Back-end</h3><div class="tags"><span class="tag">Node.js</span><span class="tag">NestJS</span><span class="tag">FastAPI</span><span class="tag">PostgreSQL</span><span class="tag">Prisma</span></div></div>
+      <div><h3>Front-end</h3><div class="tags"><span class="tag">React</span><span class="tag">Angular</span><span class="tag">Streamlit</span><span class="tag">HTML & CSS</span></div></div>
+      <div><h3>IA</h3><div class="tags"><span class="tag">Ollama</span><span class="tag">ChromaDB</span><span class="tag">RAG</span><span class="tag">Claude</span><span class="tag">Agentes</span></div></div>
+      <div><h3>Infra</h3><div class="tags"><span class="tag">Docker</span><span class="tag">GitHub Actions</span><span class="tag">Cloudflare</span><span class="tag">Linux / VPS</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="trabalho">
+  <div class="wrap">
+    <h2>Trabalho em destaque</h2>
+    <p class="sub">Um recorte do tipo de problema em que gosto de trabalhar.</p>
+    <div class="feature">
+      <div>
+        <div class="label">IA em saúde · Python</div>
+        <h3>Assistente de apoio à decisão clínica em saúde da mulher</h3>
+        <p>Recebe notas clínicas em texto livre, aplica guardrails determinísticos para risco crítico e casos fora de escopo, avalia o caso em cinco domínios clínicos e devolve uma síntese estruturada com diretrizes e referências — tudo com inferência local, sem enviar dados sensíveis para fora.</p>
+      </div>
+      <ul>
+        <li>FastAPI no back-end, Streamlit no front-end</li>
+        <li>RAG sobre manuais clínicos com ChromaDB</li>
+        <li>LLM local via Ollama com modelo dedicado</li>
+        <li>Docker Compose, logs estruturados e testes</li>
+        <li>Registro auditável de cada resposta</li>
+      </ul>
+    </div>
+    <p class="note">Novos projetos open source serão publicados no <a href="https://github.com/renatozimmer">GitHub</a> em breve.</p>
+  </div>
+</section>
+
+<section id="contato" class="contact">
+  <div class="wrap">
+    <h2>Vamos conversar</h2>
+    <p class="sub" style="margin-left:auto;margin-right:auto">Aberto a conversas sobre produtos SaaS, arquitetura e IA aplicada.</p>
+    <div class="cta">
+      <a class="btn primary" href="https://www.linkedin.com/in/renato-zimmer/" target="_blank" rel="noopener">Falar pelo LinkedIn</a>
+      <a class="btn" href="https://github.com/renatozimmer" target="_blank" rel="noopener">Ver no GitHub</a>
+    </div>
+  </div>
+</section>
+
+<footer>© <span id="y"></span> Renato Cardoso Zimmer · Florianópolis, SC</footer>
+<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
