@@ -108,6 +108,13 @@
 
   .edu { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
 
+  .hobby-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+  .hobby-icon { font-size: 1.6rem; margin-bottom: 6px; }
+  .achievements { margin-top: 18px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 24px; }
+  .ach-title { color: var(--accent-2); font-size: .78rem; font-weight: 600; text-transform: uppercase; letter-spacing: .08em; margin-bottom: 14px; }
+  .ach-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
+  .ach b { display: block; font-size: 1.25rem; letter-spacing: -.01em; }
+  .ach span { color: var(--muted); font-size: .88rem; }
   .contact { text-align: center; }
   .contact .sub { margin-left: auto; margin-right: auto; }
   .contact .cta { justify-content: center; }
@@ -124,6 +131,7 @@
       <li><a href="#produtos">Produtos</a></li>
       <li><a href="#projetos">Projetos</a></li>
       <li><a href="#competencias">Competências</a></li>
+      <li><a href="#hobbies">Fora do trabalho</a></li>
       <li><a href="#contato">Contato</a></li>
     </ul>
   </div>
@@ -313,6 +321,39 @@
       <div class="card"><div class="label">FIAP · 2025 – 2026</div><h3>Pós-graduação em IA para Devs</h3><p>Especialização lato sensu.</p></div>
       <div class="card"><div class="label">Estácio · 2016 – 2025</div><h3>Tecnologia da Informação / Sistemas de Informação</h3><p>Bacharelado.</p></div>
       <div class="card"><div class="label">Udemy · 2019</div><h3>Construindo aplicações web com Angular</h3><p>Certificação.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="hobbies">
+  <div class="wrap">
+    <h2>Fora do trabalho</h2>
+    <p class="sub">Esporte, família e estrada. A disciplina dos treinos é a mesma que levo para os projetos.</p>
+    <div class="hobby-grid">
+      <div class="card hobby">
+        <div class="hobby-icon">🏋️</div>
+        <h3>CrossFit em família</h3>
+        <p>Pratico esportes — principalmente CrossFit, que treino junto com minhas filhas, <strong>Alice e Sophia</strong>.</p>
+      </div>
+      <div class="card hobby">
+        <div class="hobby-icon">🏊</div>
+        <h3>Rumo ao triathlon full aos 40</h3>
+        <p>Treino há 3 anos com um objetivo: completar um <strong>triathlon full</strong> aos 40. Faltam 7 anos de preparação — e no caminho ainda vêm uma maratona de 42 km e mais de 4 km de natação.</p>
+      </div>
+      <div class="card hobby">
+        <div class="hobby-icon">🏍️</div>
+        <h3>Moto e estrada</h3>
+        <p>Apaixonado por motos. Gosto de viajar de moto com minha esposa, <strong>Andressa</strong> — nossos destinos favoritos são Gramado e a Serra Catarinense.</p>
+      </div>
+    </div>
+    <div class="achievements">
+      <div class="ach-title">Conquistas recentes</div>
+      <div class="ach-list">
+        <div class="ach"><b>15 km</b><span>de corrida · nov/2026</span></div>
+        <div class="ach"><b>🏆 Campeão</b><span>categoria Intermediário do campeonato interno de CrossFit · nov/2026</span></div>
+        <div class="ach"><b>1º triathlon</b><span>distância Sprint · nov/2026</span></div>
+        <div class="ach"><b>200 km</b><span>de pedal em um dia — o ciclismo me acompanha há muitos anos</span></div>
+      </div>
     </div>
   </div>
 </section>
